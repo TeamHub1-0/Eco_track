@@ -11,7 +11,7 @@ router.get("/", async (req, res) => {
 
     res.json(rows);
   } catch (error) {
-    console.error("Error fetching missions:", error.message);
+    console.error("Error fetching missions: ", error.message);
 
     res.status(500).json({
       message: "Failed to fetch missions"
